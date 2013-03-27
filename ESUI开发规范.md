@@ -15,3 +15,15 @@
      * @private
      */
     this.innerIndex = {};
+
+## 内容相关函数命名
+
+所有需要进行HTML转义的设置内容的方法，均以 **Text** 结尾，如：
+
+- `setContentText`
+- `setTitleText`
+
+对应的，不进行HTML转义的设置内容的方法，不得以 **Text** 结尾，如：
+
+- `setContent`
+- `setTitle`
